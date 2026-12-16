@@ -2,17 +2,146 @@
 <!DOCTYPE html>
 <html lang="bn">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Chek-it </title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Check-it | My Website</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #080b20, #18234a);
+    color: white;
+    min-height: 100vh;
+}
+
+header {
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #00e5ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 7vw, 60px);
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #00e5ff;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #c5cce0;
+    margin-bottom: 30px;
+}
+
+button {
+    padding: 14px 35px;
+    border: none;
+    border-radius: 30px;
+    background: #00d9ff;
+    color: #071124;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+.card {
+    margin-top: 50px;
+    padding: 25px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 18px;
+    width: min(100%, 350px);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #9da9c7;
+}
+
+</style>
 </head>
+
 <body>
 
-    <h1>আমার ওয়েবসাইটে স্বাগতম!</h1>
+<header>
+    <div class="logo">Check-it</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
 
-    <p>আমি Software Engineering ।</p>
+<section class="hero">
 
-    <button>Click Here</button>
+    <h1>স্বাগতম <span>Check-it</span>-এ!</h1>
+
+    <p>
+        Welcome to My Website.
+        Explore Something New.
+    </p>
+
+    <button onclick="showMessage()">
+        Click Here
+    </button>
+
+    <div class="card" id="about">
+        <h2>About Me</h2>
+        <p>
+            আমি একজন Software Engineering শিক্ষার্থী।
+            নতুন কিছু শেখা এবং তৈরি করা আমার লক্ষ্য।
+        </p>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Check-it | All Rights Reserved
+</footer>
+
+<script>
+function showMessage() {
+    alert("Welcome to Check-it Website!");
+}
+</script>
 
 </body>
 </html>
